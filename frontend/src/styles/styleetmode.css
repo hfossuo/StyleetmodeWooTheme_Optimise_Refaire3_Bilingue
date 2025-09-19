@@ -1990,3 +1990,147 @@ body {
     scroll-behavior: auto;
   }
 }
+
+/* Mobile landscape orientation */
+@media (max-width: 896px) and (orientation: landscape) and (max-height: 500px) {
+  .hero-section {
+    padding: 20px 0 30px;
+    min-height: auto;
+  }
+  
+  .hero-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    text-align: left;
+  }
+  
+  .hero-title {
+    font-size: 24px;
+  }
+  
+  .hero-subtitle {
+    font-size: 16px;
+  }
+  
+  .promotion-box {
+    padding: 16px;
+    margin-bottom: 20px;
+  }
+  
+  .hero-buttons {
+    flex-direction: row;
+    gap: 12px;
+  }
+  
+  .btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+  
+  .product-section {
+    padding: 40px 0;
+  }
+  
+  .header-main {
+    padding: 10px 0;
+  }
+}
+
+/* Foldable phones and narrow screens */
+@media (max-width: 280px) {
+  .site-logo {
+    font-size: 18px;
+  }
+  
+  .header-actions {
+    gap: 4px;
+  }
+  
+  .header-action {
+    padding: 6px;
+  }
+  
+  .hero-title {
+    font-size: 20px;
+  }
+  
+  .btn {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+  
+  .product-card {
+    margin: 0 4px;
+  }
+}
+
+/* Large tablets and small laptops (768px - 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .hero-content {
+    gap: 40px;
+  }
+  
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .product-actions {
+    opacity: 1; /* Always show on touch devices */
+  }
+  
+  .add-to-cart-btn {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .header-action:hover,
+  .btn:hover,
+  .product-action-btn:hover {
+    transform: none; /* Disable hover transforms on touch */
+  }
+  
+  .product-card:hover {
+    transform: none;
+  }
+}
+
+/* Print styles */
+@media print {
+  .header-top,
+  .header-actions,
+  .mobile-menu,
+  .search-overlay,
+  .btn,
+  .add-to-cart-btn,
+  .product-actions {
+    display: none !important;
+  }
+  
+  .site-header {
+    position: static;
+    box-shadow: none;
+    border-bottom: 2px solid #000;
+  }
+  
+  .hero-section {
+    background: white !important;
+    color: black !important;
+  }
+  
+  .product-card {
+    break-inside: avoid;
+    border: 1px solid #000;
+    margin-bottom: 20px;
+  }
+}
